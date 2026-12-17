@@ -17,8 +17,8 @@
       "arXiv"
     ],
     "rollingWindowMonths": 24,
-    "cutoffDate": "2024-11-26",
-    "lastContentChange": "2026-11-26T17:48:04.097Z"
+    "cutoffDate": "2024-12-17",
+    "lastContentChange": "2026-12-17T14:29:16.898Z"
   },
   "publications": [
     {
@@ -128,8 +128,8 @@
       ],
       "date": "2025-09-01",
       "year": 2025,
-      "venue": "Journal of Geophysical Research Machine Learning and Computation",
-      "citation": "Journal of Geophysical Research Machine Learning and Computation, 2(3), e2025JH000667, (2025)",
+      "venue": "Journal of Geophysical Research: Machine Learning and Computation",
+      "citation": "Journal of Geophysical Research: Machine Learning and Computation, 2(3), e2025JH000667, (2025)",
       "href": "https://doi.org/10.1029/2025jh000667",
       "doi": "10.1029/2025jh000667",
       "type": "article",
