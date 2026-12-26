@@ -17,8 +17,8 @@
       "arXiv"
     ],
     "rollingWindowMonths": 24,
-    "cutoffDate": "2024-12-17",
-    "lastContentChange": "2026-12-17T14:29:16.898Z"
+    "cutoffDate": "2024-12-26",
+    "lastContentChange": "2026-12-26T14:17:56.871Z"
   },
   "publications": [
     {
@@ -126,7 +126,7 @@
         "Hayden Ringer",
         "Jared P. Whitehead"
       ],
-      "date": "2025-09-01",
+      "date": "2025-09-09",
       "year": 2025,
       "venue": "Journal of Geophysical Research: Machine Learning and Computation",
       "citation": "Journal of Geophysical Research: Machine Learning and Computation, 2(3), e2025JH000667, (2025)",
