@@ -17,10 +17,39 @@
       "arXiv"
     ],
     "rollingWindowMonths": 24,
-    "cutoffDate": "2024-12-26",
-    "lastContentChange": "2026-12-26T14:17:56.871Z"
+    "cutoffDate": "2025-01-01",
+    "lastContentChange": "2027-01-01T15:55:23.754Z"
   },
   "publications": [
+    {
+      "key": "arxiv:2612.48897",
+      "title": "Swift Tsunami Arrival Time Estimation (STATE)",
+      "summary": "The authors propose an algorithm that calculates the arrival time of a tsunami wave given minimal information about the source of that tsunami, i.e. only the longitude-latitude and origination time are required.",
+      "summaryOrigin": "abstract",
+      "authors": [
+        "Ashley Spencer",
+        "Hayden J. Ringer",
+        "Jared P. Whitehead"
+      ],
+      "date": "2026-12-30",
+      "year": 2026,
+      "venue": "arXiv",
+      "citation": "arXiv:2612.48897 (2026)",
+      "href": "https://arxiv.org/abs/2612.48897",
+      "doi": "",
+      "type": "preprint",
+      "arxivId": "2612.48897",
+      "openAlexId": "W7255403150",
+      "semanticScholarId": "a20ada4a86b318ed821690bfe1103a0f87207d5c",
+      "sources": [
+        "OpenAlex",
+        "Semantic Scholar"
+      ],
+      "validatedBy": [
+        "OpenAlex BYU affiliation",
+        "Semantic Scholar author 47224789"
+      ]
+    },
     {
       "key": "arxiv:2610.02686",
       "title": "Asymptotic approximation of sensitivities in finite dimensional continuous data assimilation with application to parameter estimation",
